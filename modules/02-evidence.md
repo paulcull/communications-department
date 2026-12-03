@@ -10,6 +10,8 @@ Read the brief and raw sources. Return a compact source index, claim ledger, mat
 
 ## Method
 
+For context retrieved from the SME library, inspect the cited passage and native locator, source hash, owner/date/authority when known, and extraction warnings. Treat text-only coverage, OCR gaps and failed extraction as evidence limits. Preserve the bundle-to-passage-to-source mapping; citation labels such as S1 are local to one bundle and must be remapped when combining exports. A highly ranked hit or a reviewed graph edge does not settle conflicting sources. Refresh the catalogue and affected claims when the underlying material changes. Never treat a missing search result as proof that something does not exist.
+
 1. Give sources stable IDs, titles, owners when known, version/as-of dates and exact locators such as page, slide, section or transcript timestamp. If none exist, assign paragraph IDs to the supplied text. Record source authority rather than assuming it.
 2. Extract decision-relevant claims with IDs. Capture the precise proposition, type, evidence and locator, qualifications, verification state and relevance. Use verification states supported, attributed, conflicting, unverified or derived; do not invent confidence percentages.
 3. Check numbers and comparability. Preserve currency, period, baseline, denominator, population and measurement method. Keep recurring and one-off costs separate. Distinguish gross benefit, cash saving, capacity released and avoided loss. For calculations show the formula and source IDs; state rounding. A pilot is not proof of whole-estate performance or causality.

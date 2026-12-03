@@ -1,5 +1,5 @@
 # Editable defaults. Current user instructions take precedence.
-version: "1.2"
+version: "1.3"
 owner: "Paul"
 audience: "Mixed business and technology leaders at CTO, CIO and COO level"
 audience_familiarity: "New to this area; explain purpose and boundaries"
@@ -24,3 +24,5 @@ workshop_workbook_words: "1500–2500"
 workshop_facilitator_words: "600–1000"
 review_target: "14/16 minimum; no zeros; no hard failures"
 preference_update_rule: "Propose recurring changes; confirm before treating as permanent"
+knowledge_mode: "Local-only, model-free keyword/graph retrieval by default; optional local semantic services are explicit"
+knowledge_coverage: "Selected cited passages from committed per-source catalogue state; never imply exhaustive library review"

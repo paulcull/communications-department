@@ -1,12 +1,14 @@
 # Paul's Communications Department
 
-Version 1.2 · 3 December 2026
+Version 1.3 · 3 December 2026
 
 **Purpose:** help a new CTO, CIO and COO understand a complex area quickly, then support progressively deeper discussion without losing the central story or changing the facts.
 
 This is an editable authoring system: a portable instruction pack, nine separate modules, a worked banking technology example and a documented evaluation. It produces copy and structural briefs that another tool can turn into Word, PowerPoint, HTML or Markdown. It contains no platform-specific deployment and is not automatically installed in Copilot or another host.
 
 ## Start here
+
+For accumulated context across many projects and documents, use the [local SME knowledge library](docs/LOCAL_KNOWLEDGE.md). Its default mode performs document ingestion, keyword search, graph persistence and cited context export locally without an LLM. The optional [Apple Silicon model path](docs/APPLE_SILICON.md) adds semantic retrieval and drafting only when requested. Follow the [library-to-agent contract](knowledge/AGENT_GUIDE.md) so selected passages and graph context remain traceable in the authoring evidence record.
 
 Use `Comms_Department_Portable_Prompt.md` as the agent's instructions or as a reference it is explicitly told to follow. Add a task and the detailed source material. Start with one agent running the roles in sequence; that gives you one place to change the approach and fewer handoff errors. Separate agents are useful for an evidence check or fresh review when your chosen host supports them, but six agent processes are not a prerequisite.
 

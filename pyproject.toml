@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sme-context"
+version = "0.1.0"
+description = "Local evidence library, persistent context graph and retrieval for the communications department"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["pypdf>=7.2,<8"]
+
+[project.scripts]
+sme = "sme_context.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sme_context*"]
+
+[tool.setuptools.package-data]
+sme_context = ["web.html"]

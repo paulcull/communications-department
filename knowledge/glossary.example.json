@@ -1,0 +1,5 @@
+[
+  {"kind": "service", "label": "Customer Data Services", "aliases": ["CDS"], "notes": "Fictional example; replace with your own glossary."},
+  {"kind": "concept", "label": "data residency", "aliases": ["processing location"], "notes": "A topic label, not an assertion about policy."},
+  {"kind": "capability", "label": "customer identifiers", "aliases": ["customer ID"], "notes": "Mention matching does not establish ownership."}
+]

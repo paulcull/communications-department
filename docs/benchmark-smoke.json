@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_smoke_not_capacity_validation",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.14.3",
+  "documents": 1000,
+  "source_bytes": 2272330,
+  "current_chunks": 3001,
+  "database_bytes": 10547784,
+  "initial_seconds": 0.5596,
+  "unchanged_rescan_seconds": 0.0663,
+  "one_changed_file_seconds": 0.0654,
+  "unchanged_files": 1000,
+  "unchanged_rescan_bytes_hashed": 0,
+  "changed_files_indexed": 1,
+  "search_queries": 50,
+  "search_median_ms": 0.085,
+  "search_p95_ms": 0.113,
+  "coverage": "Synthetic Markdown only; warm local filesystem; no real Office corpus, model, OCR or 50 GB load.",
+  "process_peak_rss_bytes": 40534016
+}
