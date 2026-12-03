@@ -1,0 +1,26 @@
+# Editable defaults. Current user instructions take precedence.
+version: "1.2"
+owner: "Paul"
+audience: "Mixed business and technology leaders at CTO, CIO and COO level"
+audience_familiarity: "New to this area; explain purpose and boundaries"
+language: "British English"
+voice: "Direct, calm, commercially aware, technically credible"
+default_level: "Executive"
+default_job: "Infer from brief; use Orient for a new leadership introduction"
+default_medium: "Markdown content, ready for another tool to render"
+default_mode: "Draft"
+coaching: "Light, 60–120 words; shorter if requested; outside audience copy"
+questions_per_batch_max: 3
+correction_passes_max: 2
+evidence_policy: "No unsupported material claims; preserve decision-changing caveats"
+research: "Use supplied evidence first; public research only when needed and permitted"
+executive_words: "120–220"
+meeting_visible_words_per_unit: "35–65"
+meeting_units: "6–8"
+meeting_reading_words: "900–1300"
+meeting_minutes: 30
+workshop_minutes_including_breaks: 240
+workshop_workbook_words: "1500–2500"
+workshop_facilitator_words: "600–1000"
+review_target: "14/16 minimum; no zeros; no hard failures"
+preference_update_rule: "Propose recurring changes; confirm before treating as permanent"
