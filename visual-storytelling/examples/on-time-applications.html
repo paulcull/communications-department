@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Both channels improved. Fewer applications finished on time.</title>
+<style>
+  :root { --ink:#172528; --muted:#4f6264; --red:#b51229; --rule:#c6d1d1; --pale:#edf3f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#fff; color:var(--ink); font:16px/1.48 Arial,Helvetica,sans-serif; }
+  main { max-width:1180px; margin:auto; padding:38px clamp(18px,4.5vw,68px) 38px; }
+  header { display:flex; justify-content:space-between; gap:12px; align-items:center; padding:0 0 13px; border-bottom:1px solid var(--ink); }
+  header strong, .eyebrow { font-size:.72rem; letter-spacing:.13em; font-weight:700; text-transform:uppercase; }
+  header strong { border-left:6px solid var(--red); padding-left:10px; }
+  header span, .note, caption, footer { color:var(--muted); font-size:.82rem; }
+  .lead { display:grid; grid-template-columns:1fr auto; gap:30px; align-items:center; padding:clamp(24px,4vw,46px) 0 26px; }
+  h1,h2,p { margin:0; }
+  h1 { font-size:clamp(2.2rem,4.5vw,3.8rem); line-height:1.04; letter-spacing:-.053em; max-width:810px; }
+  h1 span { display:block; }
+  .lead p { margin-top:14px; max-width:65ch; font-size:1.05rem; color:var(--muted); }
+  .change { border-left:1px solid var(--rule); padding-left:24px; min-width:153px; }
+  .change strong { display:block; line-height:.96; font-size:clamp(2.9rem,5vw,4.4rem); letter-spacing:-.06em; color:var(--red); }
+  .change span { display:block; color:var(--muted); font-size:.88rem; margin-top:6px; }
+  .grid { display:grid; grid-template-columns:minmax(0,1.38fr) minmax(0,1fr); gap:clamp(21px,4.6vw,56px); border-top:1px solid var(--rule); padding-top:25px; }
+  h2 { font-size:1.52rem; letter-spacing:-.04em; line-height:1.15; }
+  .sub { color:var(--muted); font-size:.9rem; margin-top:6px; }
+  fieldset { margin:15px 0 7px; padding:0; border:0; display:flex; flex-wrap:wrap; gap:4px; }
+  .sr { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
+  fieldset label { cursor:pointer; display:inline-flex; align-items:center; padding:8px 12px; border:1px solid var(--rule); border-radius:3px; font-size:.85rem; line-height:1.2; }
+  input:checked+label { background:var(--ink); color:white; border-color:var(--ink); font-weight:700; }
+  input:focus-visible+label,summary:focus-visible { outline:3px solid #087c8a; outline-offset:3px; }
+  figure { margin:0; }
+  #slope { display:block; width:100%; height:auto; max-height:326px; overflow:visible; }
+  #slope text { font-family:Arial,Helvetica,sans-serif; }
+  figcaption { border-left:3px solid var(--red); padding-left:11px; font-size:.93rem; line-height:1.4; min-height:2.8em; }
+  .mix { background:var(--pale); padding:23px clamp(16px,2.8vw,33px); align-self:start; }
+  .mix .eyebrow { color:var(--muted); margin-bottom:11px; }
+  .bar-group { margin:18px 0 16px; }
+  .bar-caption { display:flex; justify-content:space-between; gap:12px; font-size:.88rem; margin:8px 0 4px; }
+  .bar { height:15px; background:white; border:1px solid #819191; }
+  .bar i { display:block; height:100%; background:#375c5e; }
+  .mix hr { border:0; border-top:1px solid #bacbca; margin:19px 0 14px; }
+  .mix h3,.action h3 { font-size:1.05rem; margin:0 0 5px; }
+  .mix p:last-child { font-size:.93rem; }
+  .action { margin-top:22px; padding:18px 0; border-top:1px solid var(--ink); display:grid; grid-template-columns:165px 1fr; gap:20px; }
+  .action p { font-size:1rem; max-width:78ch; }
+  details { border-top:1px solid var(--rule); padding:12px 0; }
+  summary { font-weight:bold; cursor:pointer; width:fit-content; }
+  .table-wrap { overflow-x:auto; }
+  table { border-collapse:collapse; width:100%; font-size:.9rem; margin:12px 0; }
+  caption { text-align:left; }
+  th,td { text-align:right; padding:5px 8px; border-bottom:1px solid var(--rule); font-variant-numeric:tabular-nums; }
+  th:first-child,td:first-child, th:nth-child(2),td:nth-child(2) { text-align:left; }
+  footer { padding-top:8px; }
+  noscript p { padding:8px; border:1px solid var(--rule); }
+  @media (max-width:760px) {
+    main { padding-top:20px; }
+    .lead { grid-template-columns:1fr; gap:15px; }
+    .change { display:flex; align-items:baseline; gap:10px; border:0; padding:0; }
+    .change strong { font-size:2.1rem; }
+    .grid { grid-template-columns:1fr; gap:22px; }
+    .action { grid-template-columns:1fr; gap:4px; }
+    h1 span { display:inline; }
+  }
+  @media (max-width:440px) {
+    header { align-items:start; }
+    header span { text-align:right; }
+    .change { display:block; }
+    .change span { margin:3px 0 0; }
+    .mix { padding:18px; }
+  }
+  @page { size:A3 landscape; margin:16mm 20mm; }
+  @media print {
+    * { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+    body { font-size:14pt; }
+    main { margin:0; padding:0; max-width:none; }
+    header strong,.eyebrow { font-size:11pt; }
+    header span,footer,.note { font-size:11pt; }
+    .lead { display:grid; grid-template-columns:1fr auto; padding:10mm 0 8mm; }
+    h1 { font-size:40pt; max-width:250mm; }
+    h1 span { display:block; }
+    .lead p { font-size:15pt; max-width:none; }
+    .change { display:block; padding-left:8mm; border-left:1px solid var(--rule); }
+    .change strong { font-size:52pt; }
+    .change span { font-size:12pt; }
+    .grid { grid-template-columns:1.35fr 1fr; gap:12mm; padding-top:8mm; }
+    h2 { font-size:22pt; }
+    .sub,.mix p:last-child,figcaption,.bar-caption,.action p { font-size:14pt; }
+    #slope { max-height:90mm; margin-top:5mm; }
+    .mix { padding:8mm; }
+    .bar { height:5mm; }
+    .action { grid-template-columns:49mm 1fr; margin-top:8mm; padding:6mm 0 4mm; }
+    .action h3,.mix h3 { font-size:16pt; }
+    fieldset,details { display:none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header><strong>Application operations</strong><span>Fictional case study · Q1–Q2 2026</span></header>
+  <section class="lead" aria-labelledby="title">
+    <div><h1 id="title"><span>Both channels improved.</span> Fewer applications finished on time.</h1>
+    <p>More applications went through the assisted channel, where a smaller share finished within five working days.</p></div>
+    <div class="change"><strong>−8 pts</strong><span>Overall on-time rate<br>82% in Q1 to 74% in Q2</span></div>
+  </section>
+  <section class="grid" aria-label="Performance and workload">
+    <div>
+      <h2>What happened to the on-time rate?</h2>
+      <p class="sub">Share of completed applications finished within five working days</p>
+      <fieldset>
+        <legend class="sr">Comparison basis</legend>
+        <input class="sr" type="radio" name="basis" id="actual" checked><label for="actual">Actual workload</label>
+        <input class="sr" type="radio" name="basis" id="fixed"><label for="fixed">Hold Q1 channel mix fixed</label>
+      </fieldset>
+      <figure>
+        <svg id="slope" viewBox="0 0 485 258" role="img" aria-labelledby="chart-title chart-desc">
+          <title id="chart-title">On-time completion rates</title><desc id="chart-desc"></desc>
+          <g id="plot"></g>
+        </svg>
+        <figcaption id="reading" aria-live="polite">The overall rate fell from 82% to 74%. Both channels completed a larger share of their own applications on time.</figcaption>
+      </figure>
+    </div>
+    <aside class="mix">
+      <p class="eyebrow">The workload behind the rate</p>
+      <h2>Assisted applications went from one in five to three in five.</h2>
+      <div class="bar-group" aria-label="Actual assisted share of completed applications">
+        <div class="bar-caption"><span>Q1 · 200 of 1,000</span><strong>20%</strong></div><div class="bar" aria-hidden="true"><i style="width:20%"></i></div>
+        <div class="bar-caption"><span>Q2 · 600 of 1,000</span><strong>60%</strong></div><div class="bar" aria-hidden="true"><i style="width:60%"></i></div>
+      </div>
+      <hr>
+      <h3>What if the workload split had held?</h3>
+      <p>With Q1’s channel mix and Q2’s on-time rates, <strong>88%</strong> would have finished on time. That is six percentage points above Q1. The actual Q2 rate was 74%.</p>
+    </aside>
+  </section>
+  <section class="action" aria-labelledby="follow"><h3 id="follow">Where to look next</h3>
+    <p>Of the 260 applications that finished late in Q2, <strong>240 were assisted</strong>. Review those cases and the change in routing before deciding where to add capacity. The counts alone cannot tell us why more applications needed assistance.</p></section>
+  <details id="evidence">
+    <summary>Source counts and calculation</summary>
+    <div class="table-wrap"><table id="source"><caption>Fictional application completions by quarter and channel</caption>
+      <thead><tr><th scope="col">Quarter</th><th scope="col">Channel</th><th scope="col">Completed</th><th scope="col">On time</th></tr></thead>
+      <tbody>
+        <tr><td>Q1</td><td>Self-service</td><td>800</td><td>720</td></tr>
+        <tr><td>Q1</td><td>Assisted</td><td>200</td><td>100</td></tr>
+        <tr><td>Q2</td><td>Self-service</td><td>400</td><td>380</td></tr>
+        <tr><td>Q2</td><td>Assisted</td><td>600</td><td>360</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">Overall rate = on-time completions divided by all completions in that quarter. Fixed-mix Q2 = 80% × 95% + 20% × 60% = 88%. Open cases are outside this measure.</p>
+  </details>
+  <noscript><p>The comparison is available in the source counts above. Self-service rose from 90% to 95% and assisted rose from 50% to 60%.</p></noscript>
+  <footer>Source · Fictional application operations register, Q1–Q2 2026. Each quarter includes 1,000 completed applications. On time means within five working days of receipt. Open applications are excluded.</footer>
+</main>
+<script>
+  const counts = Array.from(document.querySelectorAll('#source tbody tr'), row => {
+    const [quarter, channel, completed, onTime] = Array.from(row.cells, cell => cell.textContent);
+    return {quarter, channel, completed:Number(completed), onTime:Number(onTime)};
+  });
+  const q1 = counts.filter(row => row.quarter === 'Q1');
+  const q2 = counts.filter(row => row.quarter === 'Q2');
+  const sum = (rows, key) => rows.reduce((value, row) => value + row[key], 0);
+  const rate = row => row.onTime / row.completed;
+  const overall = rows => sum(rows, 'onTime') / sum(rows, 'completed');
+  const fixedRate = q2.reduce((value, row) => {
+    const base = q1.find(old => old.channel === row.channel);
+    return value + rate(row) * base.completed / sum(q1, 'completed');
+  }, 0);
+  const pct = n => Math.round(100*n) + '%';
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const plot = document.getElementById('plot');
+  function mark(tag, attrs, label) {
+    const element = document.createElementNS(svgNS, tag);
+    for (const [key,val] of Object.entries(attrs)) element.setAttribute(key, val);
+    if (label !== undefined) element.textContent = label;
+    plot.append(element);
+  }
+  function render() {
+    const fixed = document.getElementById('fixed').checked;
+    const finish = fixed ? fixedRate : overall(q2);
+    const points = q1.map(row => ({
+      label:row.channel, a:rate(row), b:rate(q2.find(next => next.channel === row.channel)), colour:'#435a5c'
+    }));
+    points.push({label:'Overall', a:overall(q1), b:finish, colour:'#b51229'});
+    plot.replaceChildren();
+    const start = 147, end = 409;
+    const y = n => 26+(1-n)*382;
+    for (const x of [start,end]) {
+      mark('line',{x1:x,y1:30,x2:x,y2:227,stroke:'#c6d1d1','stroke-dasharray':'2 4'});
+    }
+    mark('text',{x:start,y:15,'text-anchor':'middle','font-size':15,fill:'#435a5c'},'Q1');
+    mark('text',{x:end,y:15,'text-anchor':'middle','font-size':15,fill:'#435a5c'},fixed ? 'Q2 · fixed mix' : 'Q2');
+    for (const point of points) {
+      const focal = point.label === 'Overall';
+      mark('line',{x1:start,y1:y(point.a),x2:end,y2:y(point.b),stroke:point.colour,'stroke-width':focal ? 4 : 2});
+      for (const [x,val] of [[start,point.a],[end,point.b]]) {
+        mark('circle',{cx:x,cy:y(val),r:focal ? 5 : 4,fill:focal ? point.colour : 'white',stroke:point.colour,'stroke-width':2});
+      }
+      const attrs = {fill:point.colour,'font-size':16,'font-weight':focal ? 700 : 500,'dominant-baseline':'middle'};
+      mark('text',{...attrs,x:start-12,y:y(point.a),'text-anchor':'end'},point.label+'  '+pct(point.a));
+      mark('text',{...attrs,x:end+11,y:y(point.b)},pct(point.b));
+    }
+    const description = points.map(p => p.label+' '+pct(p.a)+' to '+pct(p.b)).join('. ')+'.';
+    document.getElementById('chart-desc').textContent = (fixed ? 'Q2 uses Q1 channel weights. ' : 'Actual rates. ')+description;
+    document.getElementById('reading').textContent = fixed
+      ? 'At Q1’s mix, the overall rate would rise from '+pct(overall(q1))+' to '+pct(finish)+'. Only the channel weights change in this comparison.'
+      : 'The overall rate fell from '+pct(overall(q1))+' to '+pct(finish)+'. Both channels completed a larger share of their own applications on time.';
+  }
+  document.querySelector('fieldset').addEventListener('change',render);
+  render();
+</script>
+</body>
+</html>
