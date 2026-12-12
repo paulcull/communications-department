@@ -1,0 +1,30 @@
+market,provider,overall_pct,online_mobile_pct,branch_pct,overdraft_pct,branch_status,overdraft_status,fieldwork_start,fieldwork_end
+Great Britain,Monzo,79,85,,78,no branch network,published,2025-07,2026-06
+Great Britain,Starling Bank,76,83,,72,no branch network,published,2025-07,2026-06
+Great Britain,Nationwide,75,76,83,74,published,published,2025-07,2026-06
+Great Britain,first direct,75,78,,70,no branch network,published,2025-07,2026-06
+Great Britain,Chase,68,75,,,no branch network,no overdraft service,2025-07,2026-06
+Great Britain,Halifax,63,77,71,69,published,published,2025-07,2026-06
+Great Britain,Lloyds,62,76,65,71,published,published,2025-07,2026-06
+Great Britain,Barclays,61,71,68,63,published,published,2025-07,2026-06
+Great Britain,Bank of Scotland,61,72,62,64,published,published,2025-07,2026-06
+Great Britain,Metro Bank,60,70,68,67,published,published,2025-07,2026-06
+Great Britain,HSBC UK,58,75,60,63,published,published,2025-07,2026-06
+Great Britain,NatWest,57,70,62,65,published,published,2025-07,2026-06
+Great Britain,Santander,55,68,63,57,published,published,2025-07,2026-06
+Great Britain,The Co-operative Bank,55,60,63,56,published,published,2025-07,2026-06
+Great Britain,TSB,54,65,62,58,published,published,2025-07,2026-06
+Great Britain,Virgin Money,49,60,64,52,published,published,2025-07,2026-06
+Great Britain,Royal Bank of Scotland,48,66,51,56,published,published,2025-07,2026-06
+Northern Ireland,Monzo,82,85,,75,no branch network,published,2025-07,2026-06
+Northern Ireland,Starling Bank,79,84,,,no branch network,not published,2025-07,2026-06
+Northern Ireland,Nationwide,76,83,81,,published,not published,2025-07,2026-06
+Northern Ireland,HSBC UK,71,85,75,69,published,published,2025-07,2026-06
+Northern Ireland,Chase,68,74,,,no branch network,no overdraft service,2025-07,2026-06
+Northern Ireland,Barclays,66,80,66,76,published,published,2025-07,2026-06
+Northern Ireland,Halifax,66,81,71,71,published,published,2025-07,2026-06
+Northern Ireland,Danske Bank,62,74,68,65,published,published,2025-07,2026-06
+Northern Ireland,Ulster Bank,58,74,63,57,published,published,2025-07,2026-06
+Northern Ireland,Santander,55,70,59,57,published,published,2025-07,2026-06
+Northern Ireland,Bank of Ireland UK,45,57,58,,published,not published,2025-07,2026-06
+Northern Ireland,AIB,44,55,51,,published,not published,2025-07,2026-06

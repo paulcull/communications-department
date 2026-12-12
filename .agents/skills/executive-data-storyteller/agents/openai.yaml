@@ -1,0 +1,4 @@
+interface:
+  display_name: "Executive Data Storyteller"
+  short_description: "Create HSBC-inspired visual stories for decision-makers"
+  default_prompt: "Use $executive-data-storyteller to inspect my data, ask what matters for this audience and create a visual briefing."
