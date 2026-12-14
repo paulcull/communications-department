@@ -14,6 +14,8 @@ Write the requested level using its profile, the shared narrative and the eviden
 6. Close with the intended understanding, decision or action. If action is needed, identify the verb, object, accountable role, timing and conditions using only supported information; flag missing ownership or dates. If no decision is sought, say what the audience should take away and what update comes next.
 7. Apply the profile's word and time budgets, then cut repetition and low-value context. Preserve a material caveat before preserving an elegant phrase. Give a brief overrun note if the minimum truthful explanation cannot fit.
 
+For `story-image`, use the Executive Data Storyteller or the host’s image tool to deliver a standalone PNG. Give it the verified exhibit figures, the scope and any qualification that must travel with the image. Read the finished image against those figures and supply alt text with the file.
+
 ## Canonical content unit
 
 Use this contract for layout or file-generation handoffs. Omit irrelevant optional fields and do not show production metadata in audience copy.
