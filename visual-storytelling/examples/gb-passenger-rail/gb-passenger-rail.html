@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long-distance operators carried a third of rail passenger-kilometres.</title><style>
+  * { box-sizing: border-box; }
+  :root { --ink: #182f36; --muted: #4d6266; --rule: #c5d2cf; }
+  body { margin: 0; font: 16px/1.48 Arial, Helvetica, sans-serif; color: var(--ink); }
+  main { max-width: 1190px; margin: auto; padding: 32px clamp(18px,5vw,64px); }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; border-bottom: 1px solid var(--ink); padding-bottom: 12px; }
+  header strong, .label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
+  header strong { border-left: 6px solid var(--accent); padding-left: 10px; }
+  header span, footer, .note { font-size: .83rem; color: var(--muted); }
+  h1,h2,h3,p,figure { margin: 0; } h1,h2 { letter-spacing: -.045em; line-height: 1.06; }
+  h1 { font-size: clamp(34px,4.4vw,58px); max-width: 24ch; } h2 { font-size: clamp(22px,2.3vw,33px); }
+  h3 { font-size: 1.05rem; }
+  .hero { margin: 30px 0 24px; } .hero p { max-width: 72ch; margin-top: 13px; color: var(--muted); font-size: 1.05rem; }
+  .body { display: grid; grid-template-columns: minmax(0,1.8fr) minmax(230px,1fr); gap: clamp(18px,4vw,48px); padding-top: 25px; border-top: 1px solid var(--rule); }
+  fieldset { margin: 0; padding: 0; border: 0; min-width: 0; } legend { padding: 0; margin: 0 0 8px; font-size: .87rem; font-weight: bold; }
+  .toggle { display: inline-block; font-size: .87rem; padding: 6px 10px; border: 1px solid var(--rule); cursor: pointer; border-radius: 2px; margin: 0 3px 6px 0; }
+  input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  input:checked + label { background: var(--ink); border-color: var(--ink); color: white; }
+  input:focus-visible + label, summary:focus-visible { outline: 3px solid #267b9e; outline-offset: 3px; }
+  figure { display: none; margin-top: 13px; } #first:checked ~ .first, #second:checked ~ .second { display: block; }
+  .caption { padding-top: 12px; border-top: 1px solid var(--rule); font-size: .93rem; }
+  aside { align-self: start; padding: clamp(18px,2.6vw,32px); background: var(--tint); }
+  aside h2 { margin: 10px 0 12px; } aside p + p { margin-top: 10px; } .stat { color: var(--accent); font-size: clamp(42px,5vw,64px); letter-spacing: -.06em; line-height: 1; font-weight: 700; }
+  .decision { margin: 24px 0 12px; border-top: 1px solid var(--ink); padding-top: 15px; display: grid; grid-template-columns: 170px 1fr; gap: 14px; }
+  .decision p { max-width: 80ch; }
+  details { margin: 14px 0; border-top: 1px solid var(--rule); padding-top: 10px; } summary { cursor: pointer; font-weight: bold; width: fit-content; }
+  .scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .88rem; } th,td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--rule); } th:first-child, td:first-child { text-align: left; }
+  a { color: inherit; text-underline-offset: 2px; } footer { margin-top: 10px; } .note { margin: 6px 0; }
+  .track { width: 100%; background: #e6ecea; display: flex; height: 23px; } .track i { display: block; } .primary { background: var(--accent); } .secondary { background: var(--secondary); }
+  .row { margin: 17px 0; } .rowhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; font-variant-numeric: tabular-nums; } .rowhead span { text-align: right; }
+  @media(max-width:720px) { .body,.decision { grid-template-columns: 1fr; } .decision { gap: 4px; } header span { text-align: right; } main { padding-top: 17px; } }
+  @page { size: A3 landscape; margin: 16mm 18mm; }
+  @media print { * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } main { max-width: none; padding: 0; } .body { grid-template-columns: 1.7fr 1fr; gap: 13mm; } .decision { grid-template-columns: 56mm 1fr; }
+    body { font-size: 15pt; } h1 { font-size: 42pt; max-width: 28ch; } .hero p, .caption { font-size: 14pt; } header strong,header span,.label,.note { font-size: 11pt; } .hero { margin: 9mm 0; }
+    legend,.toggle, details { display: none; } figure { margin-top: 0; } .decision { margin-top: 9mm; } footer { font-size: 10pt; } aside { padding: 8mm; } h2 { font-size: 24pt; } .row { margin: 5mm 0; } .track { height: 6mm; }
+  }
+
+:root { --accent: #3a4888; --secondary: #668082; --tint: #eff1f9; }
+    .pair { display: grid; grid-template-columns: 5em 1fr 3.5em; align-items: center; gap: .5em; margin: 2px 0; font-size: .82em; }
+    .pair b { text-align: right; } .pair .track { height: 8px; } .railrow { margin: 9px 0; }</style></head>
+<body><main><header><strong>Transport · passenger rail</strong><span>Great Britain · 2024/25–2025/26</span></header>
+<section class="hero"><h1>Long-distance operators carried a third of rail passenger-kilometres.</h1><p>Their services accounted for 8.5% of recorded journeys in 2025/26. Counting the distance people travelled gives those operators a much larger share of rail use.</p></section>
+<div class="body"><fieldset><legend>Choose a financial year</legend>
+<input id="first" type="radio" name="view" checked><label class="toggle" for="first">2025/26</label>
+<input id="second" type="radio" name="view"><label class="toggle" for="second">2024/25</label>
+<figure class="first" aria-label="Journey share and distance share · 2025/26"><h2>Journey share and distance share · 2025/26</h2>
+<p class="note">Each track spans 0–100% of the network total for its measure.</p>
+<div class="row railrow"><strong>Long distance</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:8.4613%"></i></div><b>8.5%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:33.3826%"></i></div><b>33.4%</b></div></div>
+<div class="row railrow"><strong>London and South East</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:69.8388%"></i></div><b>69.8%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:43.7223%"></i></div><b>43.7%</b></div></div>
+<div class="row railrow"><strong>Regional</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:21.1861%"></i></div><b>21.2%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:20.5318%"></i></div><b>20.5%</b></div></div>
+<div class="row railrow"><strong>Open access</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:0.5138%"></i></div><b>0.5%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:2.3634%"></i></div><b>2.4%</b></div></div>
+<figcaption class="caption">Long-distance operators carried 154.8 million journeys and 22.6 billion passenger-kilometres. London and South East operators carried almost 70% of journeys and about 44% of distance.</figcaption></figure>
+<figure class="second" aria-label="Journey share and distance share · 2024/25"><h2>Journey share and distance share · 2024/25</h2>
+<p class="note">Each track spans 0–100% of the network total for its measure.</p>
+<div class="row railrow"><strong>Long distance</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:8.4977%"></i></div><b>8.5%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:33.9009%"></i></div><b>33.9%</b></div></div>
+<div class="row railrow"><strong>London and South East</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:70.0700%"></i></div><b>70.1%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:43.4985%"></i></div><b>43.5%</b></div></div>
+<div class="row railrow"><strong>Regional</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:20.9117%"></i></div><b>20.9%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:20.2786%"></i></div><b>20.3%</b></div></div>
+<div class="row railrow"><strong>Open access</strong><div class="pair"><span>Journeys</span><div class="track"><i class="secondary" style="width:0.5206%"></i></div><b>0.5%</b></div><div class="pair"><span>Distance</span><div class="track"><i class="primary" style="width:2.3220%"></i></div><b>2.3%</b></div></div>
+<figcaption class="caption">A similar split was already visible a year earlier. Long-distance operators carried 146.9 million journeys and 21.9 billion passenger-kilometres.</figcaption></figure>
+</fieldset><aside><p class="label">Long-distance operators · 2025/26</p><h2 class="stat">146 km</h2><p>Average distance per recorded journey on these operators. Across all operators it was about <strong>37 km</strong>.</p><p>One passenger travelling ten kilometres contributes ten passenger-kilometres.</p></aside></div>
+<section class="decision"><h3>For network planners</h3><p>Use journey counts to understand the volume of trips and passenger-kilometres to understand the distance served. For a capacity decision, check route-level loads at peak times as well.</p></section>
+<details><summary>Source figures and calculation</summary><div class="scroll"><table><thead><tr><th>Financial year</th><th>Operator sector</th><th>Journeys (million)</th><th>Passenger-km (billion)</th></tr></thead><tbody>
+<tr><td>Apr 2024 to Mar 2025</td><td>Long distance</td><td>146.9</td><td>21.9</td></tr>
+<tr><td>Apr 2024 to Mar 2025</td><td>London and South East</td><td>1211.3</td><td>28.1</td></tr>
+<tr><td>Apr 2024 to Mar 2025</td><td>Regional</td><td>361.5</td><td>13.1</td></tr>
+<tr><td>Apr 2024 to Mar 2025</td><td>Open access</td><td>9.0</td><td>1.5</td></tr>
+<tr><td>Apr 2024 to Mar 2025</td><td>All operators</td><td>1728.7</td><td>64.6</td></tr>
+<tr><td>Apr 2025 to Mar 2026</td><td>Long distance</td><td>154.8</td><td>22.6</td></tr>
+<tr><td>Apr 2025 to Mar 2026</td><td>London and South East</td><td>1277.7</td><td>29.6</td></tr>
+<tr><td>Apr 2025 to Mar 2026</td><td>Regional</td><td>387.6</td><td>13.9</td></tr>
+<tr><td>Apr 2025 to Mar 2026</td><td>Open access</td><td>9.4</td><td>1.6</td></tr>
+<tr><td>Apr 2025 to Mar 2026</td><td>All operators</td><td>1829.5</td><td>67.7</td></tr>
+</tbody></table></div><p>Shares divide each operator sector by the published all-operator total for the same measure and financial year. The long-distance category describes operators. ORR marks these annual figures provisional. Split ticketing can inflate recorded journeys and reduce the implied average distance. Source values are rounded.</p></details>
+<footer>Source · Office of Rail and Road, <a href="https://dataportal.orr.gov.uk/statistics/usage/passenger-rail-usage/table-1221-passenger-journeys-by-sector/">table 1221a, passenger journeys</a> and <a href="https://dataportal.orr.gov.uk/statistics/usage/passenger-rail-usage/table-1231-passenger-kilometres-by-sector/">table 1231a, passenger-kilometres</a>. October 2026 edition. Great Britain mainline rail. Contains public sector information licensed under the Open Government Licence v3.0.</footer></main></body></html>

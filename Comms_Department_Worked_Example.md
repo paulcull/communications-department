@@ -2,7 +2,7 @@
 
 As of 3 December 2026 · Fictional demonstration material
 
-All organisations, figures and statements in this pack are invented for this demonstration. They are not claims about Paul, HSBC or any live programme. Audience copy is separated below from the editorial record. No funding or regulatory approval is requested or implied.
+All organisations, figures and statements in this pack are invented for this demonstration. The example describes a fictional programme. Audience copy is separated below from the editorial record. No funding or regulatory approval is requested or implied.
 
 ## Executive copy
 

@@ -1,6 +1,6 @@
 ---
 name: executive-data-storyteller
-description: Turn spreadsheets, extracts and reported figures into HSBC-inspired executive or stakeholder data stories. Use for visual briefings, posters, interactive HTML explainers and decision exhibits.
+description: Turn spreadsheets, extracts and reported figures into executive or stakeholder data stories. Use for visual briefings, posters, interactive HTML explainers and decision exhibits.
 ---
 
 # Executive Data Storyteller
@@ -37,7 +37,7 @@ Give the reader a finding as the headline, one dominant exhibit as proof and a s
 
 Make the creative choice earn its space. A useful interaction lets a sceptical reader test the explanation. A useful annotation sits at the point where the story changes. Keep exact-value lookup in an evidence table or appendix. Use zero-based bars, consistent scales for comparable panels, direct labels and units. Indicate direction, selection and uncertainty with text or shape as well as colour.
 
-Use supplied HSBC brand assets and templates when available. Otherwise take direction from the hierarchy in HSBC's public investor reporting. Use a light ground, charcoal type, disciplined alignment, generous space and one selective red accent. Give red an explicit meaning within a chart if it encodes data. Keep the prose specific and in plain British English. Use logos and official classifications only when supplied for the job. Public references include the [annual results presentation](https://www.hsbc.com/-/files/hsbc/investors/hsbc-results/2025/annual/pdfs/hsbc-holdings-plc/260225-annual-results-2025-presentation-to-investors-and-analysts.pdf) and the [results quick read](https://www.hsbc.com/investors/results-and-announcements/all-reporting/annual-results-2025-quick-read).
+Use the commissioning organisation’s supplied template when available. Otherwise choose a restrained palette, direct labels and a single accent that highlights the comparison. Use plain British English. Reserve logos and official classifications for assets supplied for the commission.
 
 ## Deliver for the setting
 

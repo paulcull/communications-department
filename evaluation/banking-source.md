@@ -1,6 +1,6 @@
 # Fictional source bundle — Customer Data Services
 
-All organisations, figures and statements below are invented for a demonstration. They are not claims about Paul, HSBC or any live programme.
+All organisations, figures and statements below are invented for a demonstration. The example describes a fictional programme.
 
 ## Commission
 

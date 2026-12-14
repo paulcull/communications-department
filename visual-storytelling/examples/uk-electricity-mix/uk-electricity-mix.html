@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renewables gained ground. Low-carbon power lost share.</title><style>
+  * { box-sizing: border-box; }
+  :root { --ink: #182f36; --muted: #4d6266; --rule: #c5d2cf; }
+  body { margin: 0; font: 16px/1.48 Arial, Helvetica, sans-serif; color: var(--ink); }
+  main { max-width: 1190px; margin: auto; padding: 32px clamp(18px,5vw,64px); }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; border-bottom: 1px solid var(--ink); padding-bottom: 12px; }
+  header strong, .label { font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; }
+  header strong { border-left: 6px solid var(--accent); padding-left: 10px; }
+  header span, footer, .note { font-size: .83rem; color: var(--muted); }
+  h1,h2,h3,p,figure { margin: 0; } h1,h2 { letter-spacing: -.045em; line-height: 1.06; }
+  h1 { font-size: clamp(34px,4.4vw,58px); max-width: 24ch; } h2 { font-size: clamp(22px,2.3vw,33px); }
+  h3 { font-size: 1.05rem; }
+  .hero { margin: 30px 0 24px; } .hero p { max-width: 72ch; margin-top: 13px; color: var(--muted); font-size: 1.05rem; }
+  .body { display: grid; grid-template-columns: minmax(0,1.8fr) minmax(230px,1fr); gap: clamp(18px,4vw,48px); padding-top: 25px; border-top: 1px solid var(--rule); }
+  fieldset { margin: 0; padding: 0; border: 0; min-width: 0; } legend { padding: 0; margin: 0 0 8px; font-size: .87rem; font-weight: bold; }
+  .toggle { display: inline-block; font-size: .87rem; padding: 6px 10px; border: 1px solid var(--rule); cursor: pointer; border-radius: 2px; margin: 0 3px 6px 0; }
+  input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  input:checked + label { background: var(--ink); border-color: var(--ink); color: white; }
+  input:focus-visible + label, summary:focus-visible { outline: 3px solid #267b9e; outline-offset: 3px; }
+  figure { display: none; margin-top: 13px; } #first:checked ~ .first, #second:checked ~ .second { display: block; }
+  .caption { padding-top: 12px; border-top: 1px solid var(--rule); font-size: .93rem; }
+  aside { align-self: start; padding: clamp(18px,2.6vw,32px); background: var(--tint); }
+  aside h2 { margin: 10px 0 12px; } aside p + p { margin-top: 10px; } .stat { color: var(--accent); font-size: clamp(42px,5vw,64px); letter-spacing: -.06em; line-height: 1; font-weight: 700; }
+  .decision { margin: 24px 0 12px; border-top: 1px solid var(--ink); padding-top: 15px; display: grid; grid-template-columns: 170px 1fr; gap: 14px; }
+  .decision p { max-width: 80ch; }
+  details { margin: 14px 0; border-top: 1px solid var(--rule); padding-top: 10px; } summary { cursor: pointer; font-weight: bold; width: fit-content; }
+  .scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: .88rem; } th,td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--rule); } th:first-child, td:first-child { text-align: left; }
+  a { color: inherit; text-underline-offset: 2px; } footer { margin-top: 10px; } .note { margin: 6px 0; }
+  .track { width: 100%; background: #e6ecea; display: flex; height: 23px; } .track i { display: block; } .primary { background: var(--accent); } .secondary { background: var(--secondary); }
+  .row { margin: 17px 0; } .rowhead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 4px; font-variant-numeric: tabular-nums; } .rowhead span { text-align: right; }
+  @media(max-width:720px) { .body,.decision { grid-template-columns: 1fr; } .decision { gap: 4px; } header span { text-align: right; } main { padding-top: 17px; } }
+  @page { size: A3 landscape; margin: 16mm 18mm; }
+  @media print { * { print-color-adjust: exact; -webkit-print-color-adjust: exact; } main { max-width: none; padding: 0; } .body { grid-template-columns: 1.7fr 1fr; gap: 13mm; } .decision { grid-template-columns: 56mm 1fr; }
+    body { font-size: 15pt; } h1 { font-size: 42pt; max-width: 28ch; } .hero p, .caption { font-size: 14pt; } header strong,header span,.label,.note { font-size: 11pt; } .hero { margin: 9mm 0; }
+    legend,.toggle, details { display: none; } figure { margin-top: 0; } .decision { margin-top: 9mm; } footer { font-size: 10pt; } aside { padding: 8mm; } h2 { font-size: 24pt; } .row { margin: 5mm 0; } .track { height: 6mm; }
+  }
+
+:root { --accent: #096753; --secondary: #b57222; --tint: #ecf4ed; }</style></head>
+<body><main><header><strong>Energy · electricity generation</strong><span>United Kingdom · 2024–2025</span></header>
+<section class="hero"><h1>Renewables gained ground. Low-carbon power lost share.</h1><p>Renewables supplied a record 52.1% of UK electricity generation in 2025. Nuclear’s share fell enough to outweigh that gain when the two sources are counted together.</p></section>
+<div class="body"><fieldset><legend>Choose which sources to count</legend>
+<input id="first" type="radio" name="view" checked><label class="toggle" for="first">Renewables + nuclear</label>
+<input id="second" type="radio" name="view"><label class="toggle" for="second">Renewables only</label>
+<figure class="first" aria-label="Low-carbon share fell to 64.3%"><h2>Low-carbon share fell to 64.3%</h2>
+<p class="note">Share of all electricity generated in the UK · bars run from 0 to 100%</p>
+<div class="row"><div class="rowhead"><strong>2024</strong><span>64.7%</span></div><div class="track" aria-hidden="true"><i class="primary" style="width:50.5%"></i><i class="secondary" style="width:14.2%"></i></div><p class="note">50.5% renewable + 14.2% nuclear</p></div>
+<div class="row"><div class="rowhead"><strong>2025</strong><span>64.3%</span></div><div class="track" aria-hidden="true"><i class="primary" style="width:52.1%"></i><i class="secondary" style="width:12.2%"></i></div><p class="note">52.1% renewable + 12.2% nuclear</p></div>
+<figcaption class="caption">Renewables gained 1.6 percentage points. Nuclear lost 2.0 points. Together those changes reduced the low-carbon share by 0.4 points.</figcaption></figure>
+<figure class="second" aria-label="Renewables reached 52.1%"><h2>Renewables reached 52.1%</h2>
+<p class="note">Share of all electricity generated in the UK · bars run from 0 to 100%</p>
+<div class="row"><div class="rowhead"><strong>2024</strong><span>50.5%</span></div><div class="track" aria-hidden="true"><i class="primary" style="width:50.5%"></i></div><p class="note">Renewable sources</p></div>
+<div class="row"><div class="rowhead"><strong>2025</strong><span>52.1%</span></div><div class="track" aria-hidden="true"><i class="primary" style="width:52.1%"></i></div><p class="note">Renewable sources</p></div>
+<figcaption class="caption">The renewable share rose from 50.5% to 52.1%. Switch to renewables plus nuclear to see the change in total low-carbon share.</figcaption></figure>
+</fieldset><aside><p class="label">Renewable output in 2025</p><h2 class="stat">153 TWh</h2><p>Renewables generated 5.9% more electricity than in 2024. UK generation from all sources also grew, by 2.6%.</p><p>Nuclear output fell from 40.6 to 35.9 TWh.</p></aside></div>
+<section class="decision"><h3>For energy planners</h3><p>Track both measures when reviewing the generation mix. Renewable output describes the expansion of one group of sources. Adding nuclear shows how the low-carbon share of the whole system changed.</p></section>
+<details><summary>Source figures and calculation</summary><div class="scroll"><table><thead><tr><th>Year</th><th>Renewables (%)</th><th>Nuclear (%)</th><th>Low-carbon (%)</th></tr></thead><tbody>
+<tr><td>2024</td><td>50.5</td><td>14.2</td><td>64.7</td></tr>
+<tr><td>2025</td><td>52.1</td><td>12.2</td><td>64.3</td></tr>
+</tbody></table></div><p>Low-carbon generation is renewables plus nuclear. Each share uses UK domestic electricity generation in that calendar year. Imports and installed capacity are outside the denominator. Changes are calculated from shares rounded to one decimal place.</p></details>
+<footer>Sources · Department for Energy Security and Net Zero, <a href="https://assets.publishing.service.gov.uk/media/6aba96e8997a4b2950ccf02c/DUKES_2026_Chapter_5.pdf">DUKES 2026, chapter 5</a> and <a href="https://assets.publishing.service.gov.uk/media/6a6cb5f00c36759b5ccaa2f5/UK_Energy_in_Brief_2026.pdf#page=29">UK Energy in Brief 2026, electricity generated by fuel type</a>. Crown copyright. Contains public sector information licensed under the Open Government Licence v3.0.</footer></main></body></html>
