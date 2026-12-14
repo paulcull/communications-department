@@ -1,6 +1,6 @@
 ---
 name: executive-data-storyteller
-description: Turn spreadsheets, extracts and reported figures into executive or stakeholder data stories. Use for visual briefings, posters, interactive HTML explainers and decision exhibits.
+description: Turn spreadsheets, extracts and reported figures into executive or stakeholder data stories. Use for visual briefings, posters, interactive HTML explainers and story-image infographics delivered as image files.
 ---
 
 # Executive Data Storyteller
@@ -41,6 +41,7 @@ Use the commissioning organisation’s supplied template when available. Otherwi
 
 ## Deliver for the setting
 
+- **`story-image` (PNG infographic).** Use when the reader will receive one image in a chat, email or slide. Generate an original illustration or visual metaphor that makes the comparison easier to understand. Set the verified headline, numbers, labels, periods, geography, material caveat and short source credit on the image itself. Use a chart renderer for marks whose size encodes quantity. When the image generator draws the text, inspect each printed value and label against the source, and correct any error before delivery. Check legibility at the intended viewing size. Return the standalone PNG with concise alt text and a link to the source figures. If image generation is unavailable, tell the user what the host can render.
 - **Poster or one-page brief.** Compose for the specified paper size, orientation and viewing distance. Use an oversized takeaway, one focal visual, an adjacent material qualification and a legible source line. Render the PDF and inspect the actual page for clipping and legibility.
 - **Interactive HTML.** Put the takeaway in the initial view. Use a meaningful control such as holding a mix fixed, comparing with a target or revealing the tail. Update the marks, units, labels and commentary together. Provide keyboard operation, a text equivalent and an accessible data view. For a file passed among stakeholders, embed the necessary assets and only the shareable data. Test it offline at desktop and phone widths and check the print view.
 - **Slides, meeting exhibits or another medium.** Match the reader's task. A slide needs one visual argument that can be read from the back of the room. A workshop may benefit from an annotated journey or a scenario exercise. A recurring monitor can justify a dashboard. Use the host's native authoring tools to create the file and render the result.
